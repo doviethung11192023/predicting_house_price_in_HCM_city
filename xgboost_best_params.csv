@@ -1,0 +1,2 @@
+n_estimators,max_depth,min_child_weight,learning_rate,gamma,reg_alpha,reg_lambda,subsample,colsample_bytree,colsample_bylevel,random_state,n_jobs,tree_method,verbosity
+1500,11,5,0.024685611297615245,0.016680919418327375,0.5387522144974992,0.7780460770817227,0.8037680697400992,0.6754233836924558,0.601414980804104,42,-1,hist,0
